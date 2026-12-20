@@ -14,7 +14,7 @@ export const maxDuration = 120;
 
 type Update = {
   message?: { chat: { id: number; type: string }; text?: string; message_id: number; voice?: Voice; audio?: Voice };
-  callback_query?: { id: string; from: { id: number }; data?: string; message?: { chat: { id: number }; message_id: number } };
+  callback_query?: { id: string; from: { id: number; first_name?: string }; data?: string; message?: { chat: { id: number }; message_id: number } };
 };
 
 function signed(req: Request) {
@@ -71,6 +71,22 @@ export async function POST(req: Request) {
   const owner = process.env.HUB_ALERT_CHAT_ID;
 
   const cb = upd.callback_query;
+  if (cb?.data?.startsWith('pj:')) {
+    // Pajamaria group buttons: the shop checks the chat, changes the order and answers Telegram itself.
+    const secret = process.env.PJ_TG_SECRET;
+    after(async () => {
+      const r = secret
+        ? await fetch('https://pajamaria.gulyayim.uz/api/tg', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'x-pj-secret': secret },
+            body: JSON.stringify({ callback_query: cb }),
+            signal: AbortSignal.timeout(25_000),
+          }).catch(() => null)
+        : null;
+      if (!r?.ok) await tg('answerCallbackQuery', { callback_query_id: cb.id, text: 'Pajamaria CRM javob bermadi. Qayta bosing.', show_alert: true });
+    });
+    return Response.json({ ok: true });
+  }
   if (cb) {
     const m = /^a:([0-9a-f-]{36}):(y|n)$/i.exec(cb.data ?? '');
     if (String(cb.from.id) !== owner || !m || !cb.message) {
