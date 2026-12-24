@@ -252,6 +252,14 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adju
 .shots.duo .phone { width: 58%; max-width: 250px; border-bottom: 0; border-radius: 22px 22px 0 0; box-shadow: none; }
 @media (min-width: 760px) { .shots.duo { grid-template-columns: 1fr 22%; gap: 32px; } .shots.duo .phone { width: 100%; } }
 @media (min-width: 900px) { .shots { padding: 56px 56px 0; } }
+/* Mobil ilova ekranlari: uchta telefon, o'rtadagisi balandroq */
+.phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 2.4%, 24px); width: 100%; max-width: 860px; margin: 0 auto; align-items: end; }
+.phones .phone { position: static; width: auto; border-bottom: 0; border-radius: clamp(12px, 2vw, 24px) clamp(12px, 2vw, 24px) 0 0; box-shadow: none; aspect-ratio: 9 / 15; transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.phones .phone:nth-child(2) { aspect-ratio: 9 / 16.6; }
+.case:hover .phones .phone { transform: translateY(6px); }
+.case:hover .phones .phone:nth-child(2) { transform: none; }
+.case-vis.appv { justify-content: center; }
+.case-vis.appv .phones { flex: none; width: 126%; max-width: 640px; }
 .shots.chatv { padding: 40px 20px; display: flex; justify-content: center; }
 .two { display: grid; gap: 32px; }
 @media (min-width: 900px) { .two { grid-template-columns: 0.8fr 1.2fr; gap: 64px; } }
@@ -370,7 +378,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adju
 .own-res { font-weight: 600; font-size: 18px; line-height: 1.35; letter-spacing: -0.01em; }
 .own .cover { position: absolute; inset: 0; z-index: 1; }
 .own .link { margin-top: auto; }
-@media (min-width: 900px) { .owns { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 900px) { .owns { grid-template-columns: repeat(2, 1fr); } }
 
 /* Mijoz loyihalari: skrollda ustma-ust taxlanadi */
 @media (min-width: 900px) and (min-height: 640px) {

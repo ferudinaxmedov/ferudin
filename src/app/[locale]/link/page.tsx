@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 
 const SITE = 'https://ferudin.uz';
 const FAN = ['dentaflow-m', 'hongsam-m', 'skyplus-m'];
-const NAMES = ['SeedBee', 'DentaFlow', 'SkyPlus', 'Hongsam', 'AI Blok', 'First Cosmetics', 'Airbnb bot'];
+const NAMES = ['SeedBee', 'DentaFlow', 'SkyPlus', 'Hongsam', 'AI Blok', 'First Cosmetics', 'Gents', 'Pajamaria', 'Airbnb bot'];
 
 export default async function LinkPage({ params }: { params: Params }) {
   const { locale } = await params;

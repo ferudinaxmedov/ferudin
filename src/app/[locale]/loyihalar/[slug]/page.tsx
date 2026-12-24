@@ -60,7 +60,7 @@ export default async function ProjectPage({ params }: { params: Params }) {
         </section>
 
         <section className="wrap" style={{ paddingBlock: '24px 0' }}>
-          <div className={`shots ${p.shot ? 'duo' : 'chatv'}`}>
+          <div className={`shots ${p.shot ? 'duo' : p.app ? 'appv' : 'chatv'}`}>
             <ProjectVisual p={p} c={c} priority phone />
           </div>
         </section>

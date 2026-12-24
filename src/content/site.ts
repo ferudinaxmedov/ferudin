@@ -25,12 +25,18 @@ const STEPS = [
 const PROJECTS = [
   { slug: 'seedbee', own: false, url: 'https://seedbee.uz', urlLabel: 'seedbee.uz', shot: 'seedbee', shot2: 'firstcosmetics', tone: '#3B63F6', crm: ['seedbee-customers', 'seedbee-products'], crmUrl: 'crm.firstcosmetics.uz',
     stack: ['Next.js', 'Supabase', 'Vercel', 'Click', 'Payme', 'Eskiz SMS', 'Telegram Bot API', 'Claude AI', 'Expo / React Native'] },
+  { slug: 'first-cosmetics', own: false, url: 'https://play.google.com/store/apps/details?id=uz.firstcosmetics.app', urlLabel: 'Google Play', app: ['fcapp-1', 'fcapp-2', 'fcapp-3'], tone: '#6E1F35',
+    stack: ['Expo / React Native', 'TypeScript', 'Next.js API', 'Supabase', 'Click', 'Payme', 'Eskiz SMS', 'Google Play'] },
+  { slug: 'gents', own: false, url: 'https://gents-store.uz', urlLabel: 'gents-store.uz', shot: 'gents', tone: '#2E4A3B',
+    stack: ['Next.js', 'PostgreSQL (Neon)', 'Vercel Blob', 'Telegram Bot API', 'Vercel'] },
   { slug: 'dentaflow', own: true, url: 'https://dentaflow.uz', urlLabel: 'dentaflow.uz', shot: 'dentaflow', tone: '#C8472B', crm: ['dentaflow-dashboard', 'dentaflow-patient'], crmUrl: 'dentaflow.uz/admin',
     stack: ['Next.js', 'Supabase', 'Vercel', 'Click', 'Payme', 'Eskiz SMS', 'Telegram Bot API', 'Gemini Live', 'Claude AI'] },
   { slug: 'skyplus', own: false, url: 'https://skyplus.uz', urlLabel: 'skyplus.uz', shot: 'skyplus', tone: '#2F6BFF', crm: ['skyplus-mocks'], crmUrl: 'crm.skyplus.uz',
     stack: ['Next.js', 'Supabase', 'Vercel', 'next-intl'] },
   { slug: 'hongsam', own: true, url: 'https://hongsam.uz', urlLabel: 'hongsam.uz', shot: 'hongsam', tone: '#A3261F',
     stack: ['Next.js', 'Vercel', 'Telegram Bot API', 'Mini App'] },
+  { slug: 'pajamaria', own: true, url: 'https://pajamaria.gulyayim.uz', urlLabel: 'pajamaria.gulyayim.uz', shot: 'pajamaria', tone: '#9A4527',
+    stack: ['HTML / CSS / JavaScript', 'Node.js', 'PostgreSQL (Neon)', 'Telegram Bot API', 'Vercel'] },
   { slug: 'ai-blok', own: true, url: 'https://community.ferudin.uz', urlLabel: 'community.ferudin.uz', shot: 'aiblok', tone: '#D9723F',
     stack: ['Next.js', 'Supabase', 'Telegram Bot API', 'Mini App'] },
   { slug: 'airbnb-bot', own: false, tone: '#1F8A70', stack: ['Telegram Bot API', 'Node.js', 'PDF', 'Railway'] },
@@ -47,7 +53,7 @@ const CHANNELS = [
   { key: 'cm', handle: 'community.ferudin.uz', url: 'https://community.ferudin.uz' },
 ] as const;
 
-const STATS = [6, 3, 3300, 106];
+const STATS = [9, 4, 3300, 106];
 const STAT_SUFFIX = ['', '', '+', ''];
 
 /* ---------- Birlashtirish ---------- */
@@ -55,7 +61,7 @@ const STAT_SUFFIX = ['', '', '+', ''];
 export type Step = { id: StepId; price: string; from: boolean; bar: number; name: string; result: string; time: string; note?: string; pairs: Pair[] };
 
 export type Project = {
-  slug: Slug; own: boolean; url?: string; urlLabel?: string; shot?: string; shot2?: string; crm?: readonly string[]; crmUrl?: string; tone: string; stack: readonly string[];
+  slug: Slug; own: boolean; url?: string; urlLabel?: string; shot?: string; shot2?: string; app?: readonly string[]; crm?: readonly string[]; crmUrl?: string; tone: string; stack: readonly string[];
   name: string; kind: string; role: string; result: string; summary: string; problem: string; shot2Label?: string;
   wins: { n: string; l: string }[]; pairs: Pair[]; similar: { label: string; price: string }[]; chat?: Chat; screens?: string[];
 };

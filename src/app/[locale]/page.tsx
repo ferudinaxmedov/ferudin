@@ -176,7 +176,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                       <span className="cover" aria-hidden />
                     </Link>
                   </div>
-                  <div className={`case-vis ${p.shot ? '' : 'chatv'}`}>
+                  <div className={`case-vis ${p.shot ? '' : p.app ? 'appv' : 'chatv'}`}>
                     <ProjectVisual p={p} c={c} />
                   </div>
                 </article>

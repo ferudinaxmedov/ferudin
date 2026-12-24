@@ -99,6 +99,19 @@ export function Pairs({ pairs, cols = false }: { pairs: Pair[]; cols?: boolean }
   );
 }
 
+/* Mobil ilova: uchta ekran yonma-yon, o'rtadagisi oldinda */
+export function AppPhones({ shots, name, c, priority = false }: { shots: readonly string[]; name: string; c: C; priority?: boolean }) {
+  return (
+    <div className="phones">
+      {shots.map((s, i) => (
+        <div key={s} className="phone">
+          <Image src={`/work/shots/${s}.webp`} alt={`${name}, ${c.ui.phoneAlt} ${i + 1}`} width={780} height={1560} sizes="(min-width: 1000px) 260px, 34vw" priority={priority} />
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export function ProjectVisual({ p, c, priority = false, phone = false }: { p: Project; c: C; priority?: boolean; phone?: boolean }) {
   if (p.shot) {
     return (
@@ -108,6 +121,7 @@ export function ProjectVisual({ p, c, priority = false, phone = false }: { p: Pr
       </>
     );
   }
+  if (p.app) return <AppPhones shots={p.app} name={p.name} c={c} priority={priority} />;
   return p.chat ? <ChatMock chat={p.chat} title={p.name} c={c} /> : null;
 }
 
