@@ -44,7 +44,7 @@ export const en: Texts = {
   },
   stats: [
     "live systems running",
-    "businesses of my own",
+    "own and family businesses",
     "customers moved from chats into a database (SeedBee)",
     "product pages on one site (Hongsam)",
   ],
@@ -66,16 +66,16 @@ export const en: Texts = {
     h2: "I build as a business owner, not as a programmer",
     story: [
       "I put businesses in order. Orders, customers and accounts scattered across chats, notebooks and memory go into one place. The owner then runs the business from what is on the screen, not from guesswork.",
-      "I don't only build for clients, I run businesses myself: DentaFlow, a system for dental clinics, Hongsam, a Korean red ginseng store, Pajamaria, a pajama store, and AI Blok, my own community. So I build every button with one question: does this give the owner money or time?",
+      "I don't only build for clients, I run businesses myself: DentaFlow, a system for dental clinics, Hongsam, a Korean red ginseng store, and AI Blok, my own community. I also built the system behind Pajamaria, the pajama store my wife Gulyayim founded. So I build every button with one question: does this give the owner money or time?",
       "Where it helps, I add AI: an assistant that drafts replies to customers, a voice assistant. The goal is not the technology, it is your time and income. I don't disappear after handover: keeping the system running is my job too.",
     ],
   },
   roles: [
-    { t: "Entrepreneur", d: "I build and run my own products: DentaFlow, Hongsam, Pajamaria, AI Blok.", tag: "4 businesses of my own" },
+    { t: "Entrepreneur", d: "I build and run my own products: DentaFlow, Hongsam, AI Blok. Pajamaria is our family business.", tag: "4 own and family businesses" },
     { t: "System builder", d: "For businesses I build the site, payments, customer database, Telegram bot and mobile app as one system.", tag: "For clients" },
     { t: "Author", d: "On the AI Blok channel I explain in plain words what AI gives a business.", tag: "Content" },
   ],
-  ownHead: { eyebrow: "My businesses", h2: "Projects I founded and run myself" },
+  ownHead: { eyebrow: "My own and family businesses", h2: "Projects we founded and run ourselves" },
   clientHead: {
     eyebrow: "Built for clients",
     h2: "Working systems, not promises",
@@ -113,7 +113,7 @@ export const en: Texts = {
     hint: "Your answers open as a ready message, you only press Send.",
   },
   link: {
-    stats: ["live systems", "own businesses", "CRM customers"],
+    stats: ["live systems", "businesses", "CRM customers"],
     ring: "I put businesses in order · orders · customers · money · ",
     siteKicker: "Main site",
     open: "Open",
@@ -455,8 +455,8 @@ export const en: Texts = {
     },
     pajamaria: {
       name: "Pajamaria",
-      kind: "Online store · CRM · Telegram orders",
-      role: "My own project",
+      kind: "Family business, founded by Gulyayim · store and CRM",
+      role: "I built the site, CRM and Telegram ordering",
       result: "Orders land in a Telegram group and sold pajamas are marked on the site automatically",
       summary: "A store for pajamas, house slippers and gift boxes. The site, stock, customers and purchases are one system, run from a phone.",
       problem: "Many models arrive in just one or two pieces. Selling only in chats, it is easy to promise the same pajamas to two people, while who bought what and which goods are on the way stays in someone's memory.",

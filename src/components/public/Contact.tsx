@@ -16,7 +16,7 @@ export default function Contact() {
     { key: 'telegram', label: t('telegram'), value: '@ferudin_ahmedov', href: 'https://t.me/ferudin_ahmedov', color: '#38bdf8' },
     { key: 'instagram', label: t('instagram'), value: '@ferudin.ibnsamad', href: 'https://instagram.com/ferudin.ibnsamad', color: '#f472b6' },
     { key: 'phone', label: t('phone'), value: '+998 93 245 06 25', href: 'tel:+998932450625', color: '#6ee7b7' },
-    { key: 'email', label: t('email'), value: 'ferudinaxmedov@gmail.com', href: 'mailto:ferudinaxmedov@gmail.com', color: '#c4b5fd' },
+    { key: 'email', label: t('email'), value: 'dev@ferudin.uz', href: 'mailto:dev@ferudin.uz', color: '#c4b5fd' },
   ] as const;
 
   return (

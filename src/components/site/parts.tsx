@@ -43,7 +43,7 @@ export function SiteFooter({ c }: { c: C }) {
           <Link href={href(c.locale, '/xizmatlar')}>{c.ui.footPrices}</Link>
           <a href={TG} target="_blank" rel="noopener noreferrer">Telegram: @ferudin_ahmedov</a>
           <a href={IG} target="_blank" rel="noopener noreferrer">Instagram: @ferudinahmedov</a>
-          <a href="mailto:ferudinaxmedov@gmail.com">ferudinaxmedov@gmail.com</a>
+          <a href="mailto:dev@ferudin.uz">dev@ferudin.uz</a>
         </div>
       </div>
     </footer>

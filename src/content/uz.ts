@@ -44,7 +44,7 @@ export const uz = {
   },
   stats: [
     "jonli ishlab turgan tizim",
-    "o'z biznesim",
+    "o'z va oilaviy biznes",
     "mijoz chatlardan bazaga yig'ildi (SeedBee)",
     "mahsulot sahifasi bitta saytda (Hongsam)",
   ],
@@ -66,16 +66,16 @@ export const uz = {
     h2: "Dasturchi ko'zi bilan emas, biznes egasi ko'zi bilan quraman",
     story: [
       "Men bizneslarni tizimlashtiraman. Chatlarda, daftarda va xotirada tarqoq yurgan buyurtma, mijoz va hisob-kitobni bitta joyga yig'aman. Shunda egasi biznesini taxmin bilan emas, ekranda ko'rib boshqaradi.",
-      "Faqat buyurtma bajarmayman, o'zim ham biznes yuritaman: DentaFlow stomatologiya klinikalari uchun tizim, Hongsam Koreya qizil jensheni do'koni, Pajamaria pijama do'koni, AI Blok esa o'z hamjamiyatim. Shuning uchun har bir tugmani \"bu egasiga pul yoki vaqt beradimi\" degan savol bilan quraman.",
+      "Faqat buyurtma bajarmayman, o'zim ham biznes yuritaman: DentaFlow stomatologiya klinikalari uchun tizim, Hongsam Koreya qizil jensheni do'koni, AI Blok esa o'z hamjamiyatim. Ayolim Gulyayim asos solgan Pajamaria pijama do'konining tizimini ham men qurganman. Shuning uchun har bir tugmani \"bu egasiga pul yoki vaqt beradimi\" degan savol bilan quraman.",
       "Kerak joyda sun'iy intellektni ham ulayman: mijoz savoliga javob tayyorlaydigan yordamchi, ovoz bilan ishlaydigan assistent. Lekin maqsad texnologiya emas, sizning vaqtingiz va daromadingiz. Topshirib ketmayman, tizim ishlab turishi ham mening ishim.",
     ],
   },
   roles: [
-    { t: "Tadbirkor", d: "O'z mahsulotlarimni quraman va yuritaman: DentaFlow, Hongsam, Pajamaria, AI Blok.", tag: "4 ta o'z biznesim" },
+    { t: "Tadbirkor", d: "O'z mahsulotlarimni quraman va yuritaman: DentaFlow, Hongsam, AI Blok. Pajamaria esa oilaviy biznesimiz.", tag: "4 ta o'z va oilaviy biznes" },
     { t: "Tizimlashtiruvchi", d: "Bizneslarga sayt, to'lov, mijozlar bazasi, Telegram bot va mobil ilovani bitta tizim qilib quraman.", tag: "Mijozlar uchun" },
     { t: "Muallif", d: "AI Blok kanalida sun'iy intellekt biznesga qanday foyda berishini oddiy tilda tushuntiraman.", tag: "Kontent" },
   ],
-  ownHead: { eyebrow: "O'z bizneslarim", h2: "O'zim asos solgan va yuritayotgan loyihalar" },
+  ownHead: { eyebrow: "O'z va oilaviy bizneslarim", h2: "O'zimiz asos solgan va yuritayotgan loyihalar" },
   clientHead: {
     eyebrow: "Mijozlar uchun qurganlarim",
     h2: "Va'da emas, ishlab turgan tizimlar",
@@ -113,7 +113,7 @@ export const uz = {
     hint: "Javoblaringiz tayyor xabar bo'lib ochiladi, siz faqat \"Yuborish\"ni bosasiz.",
   },
   link: {
-    stats: ["jonli tizim", "o'z biznesim", "mijoz bazada"],
+    stats: ["jonli tizim", "biznes", "mijoz bazada"],
     ring: "Bizneslarni tizimlashtiraman · buyurtma · mijoz · pul · ",
     siteKicker: "Asosiy sahifa",
     open: "Ochish",
@@ -455,8 +455,8 @@ export const uz = {
     },
     pajamaria: {
       name: "Pajamaria",
-      kind: "Onlayn do'kon · CRM · Telegram buyurtma",
-      role: "O'z loyiham",
+      kind: "Oilaviy biznes, asoschisi Gulyayim · do'kon va CRM",
+      role: "Sayt, CRM va Telegram buyurtmani men qurganman",
       result: "Buyurtma Telegram guruhga tushadi, sotilgan pijama saytda o'zi belgilanadi",
       summary: "Pijama, uy shippagi va sovg'a boxlari do'koni. Sayt, qoldiq, mijozlar va xaridlar bitta tizimda, do'kon telefondan yuritiladi.",
       problem: "Ko'p model atigi bir-ikki donadan keladi. Savdo faqat yozishmada yursa, bitta pijamani ikki kishiga va'da qilib qo'yish oson, kim nima olgani va qaysi tovar yo'ldaligi esa xotirada qoladi.",
